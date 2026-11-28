@@ -1,12 +1,10 @@
-![Statistical Test Prediction](assets/header.svg)
-
 <div align="center">
 
 **From a written question to a statistical method.**
 
 Python · scikit-learn · SciPy · TF-IDF · Decision Trees
 
-[Portfolio](https://harshil-prashant-shah.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harshilpshah/) · [Explore the code](#repository-guide)
+[Explore the code](#repository-guide)
 
 </div>
 
@@ -64,12 +62,6 @@ A predicted test name does not establish that its assumptions hold. The original
 ## Research
 
 [Read the associated paper or manuscript](https://link.springer.com/chapter/10.1007/978-3-032-12990-1_27). This reference was supplied by the author; publisher or Drive access conditions may apply. The paper and this repository may represent different project stages.
-
-## About the author
-
-**Harshil Prashant Shah** · MS in Management Information Systems, Texas A&M University.
-
-[Portfolio](https://harshil-prashant-shah.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harshilpshah/) · [GitHub](https://github.com/harshilshah250504)
 
 ## Data and reuse
 
